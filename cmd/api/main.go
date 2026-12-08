@@ -19,10 +19,10 @@ func main() {
 		{ID: 002, clientName: "Jane Doe", contact: "0700 215 363", portraitType: "A3-Family", price: 3500, status: "In Progress"},
 	}
 
-	fmt.Print(currentOrders[0])
-
 	newOrder := CreateOrder()
 	currentOrders = append(currentOrders, newOrder)
+
+	fmt.Println(currentOrders[:])
 }
 
 // CreateOrder collects details for a new order and returns an OrderDetails struct.
@@ -34,6 +34,7 @@ func CreateOrder() OrderDetails {
 	var portraitPrice int
 	var portraitStatus string
 
+	fmt.Println("===Enter Order Details===")
 	fmt.Print("Order ID: ")
 	fmt.Scan(&clientID)
 
