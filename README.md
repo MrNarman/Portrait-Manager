@@ -50,7 +50,7 @@ The following features describe the intended functionality of the completed appl
 
 ### Order Management
 
-- [ ] Create new portrait orders.
+- [x] Create new portrait orders.
 - [ ] Automatically generate unique order IDs.
 - [ ] Capture client information and portrait specifications.
 - [ ] Automatically calculate order pricing.
