@@ -5,6 +5,7 @@ import (
 	"time"
 )
 
+// CreateOrder creates an order from the details parsed
 func CreateOrder(clientName, clientContact string, specifications Specifications) Order {
 	currentTime := time.Now()
 	timestampedID := fmt.Sprintf("ORD-%d", currentTime.UnixNano())
